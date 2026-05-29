@@ -468,6 +468,3 @@ The horizon was always the boundary. The zeros were always on the critical line 
 
 **ERI Labs · Eric Ren · Jersey City, New Jersey · github.com/ericrenone · May 2026**
 
-*The gap is precisely identified. The proven GL(2) anchor is maximally integrated. The physical why — the conformal primon gas at the singularity — is now available. The 2027–2028 programme is designed to push as close as current mathematics and physics permit. The traversal is the work. The horizon is the boundary.*
-
-*License: CC BY-SA 4.0 + ERI Labs open-science covenant*
